@@ -1,0 +1,40 @@
+{
+  "name": "kho-vat-tu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kho vật tư: web quản lý kho + app điện thoại quét tem QR",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "next build",
+    "chay-thu": "node scripts/chay-thu.mjs",
+    "xoa-du-lieu-thu": "node scripts/xoa-du-lieu-thu.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/puppeteer": "1.4.0",
+    "@tabler/icons-react": "3.46.0",
+    "barcode-detector": "3.2.2",
+    "exceljs": "4.4.0",
+    "next": "14.2.15",
+    "pdfjs-dist": "4.10.38",
+    "qrcode": "1.5.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "3.10.1",
+    "three": "0.170.0",
+    "xlsx": "0.18.5",
+    "zxing-wasm": "3.1.6"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@types/three": "0.170.0",
+    "autoprefixer": "10.5.4",
+    "postcss": "8.5.26",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3",
+    "wrangler": "4.170.0"
+  }
+}

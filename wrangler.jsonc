@@ -1,0 +1,27 @@
+// Cấu hình máy chủ. Chạy thử trên máy thì KHÔNG cần sửa gì ở đây.
+// Đưa lên Cloudflare thật: thay database_id ở dưới (xem "Hướng dẫn cài đặt", phần Đưa lên mạng).
+{
+  "name": "kho-vat-tu",
+  "main": "worker/index.js",
+  "compatibility_date": "2024-09-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "out",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "kho-vat-tu-db", "database_id": "00000000-0000-0000-0000-000000000000" }
+  ],
+  // Nơi lưu ảnh, file chứng từ.
+  "r2_buckets": [{ "binding": "IMAGE_BUCKET", "bucket_name": "kho-vat-tu-file" }],
+  // Việc chạy tự động: mỗi 10 phút, và 0h UTC = 7h sáng giờ Việt Nam.
+  "triggers": { "crons": ["*/10 * * * *", "0 0 * * *"] },
+  "observability": { "enabled": true }
+
+  // Tính năng đang TẮT. Muốn bật: thêm dấu phẩy sau dòng trên rồi bỏ dấu // ở dòng cần dùng.
+  // "ai": { "binding": "AI" },          // AI ghép cột chứng từ, trả lời câu hỏi
+  // "browser": { "binding": "BROWSER" } // chụp ảnh gửi kèm tin Zalo
+}

@@ -1,0 +1,5 @@
+# Copy thành .dev.vars (chạy thử thì script tự tạo). KHÔNG đưa .dev.vars lên GitHub.
+# Chuỗi ngẫu nhiên dài để ký phiên đăng nhập.
+JWT_SECRET=
+# PIN app điện thoại cấp cho người mới khi quản lý để trống ô PIN (4 đến 6 số).
+KHO_PIN_MAC_DINH=
