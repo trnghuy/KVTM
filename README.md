@@ -33,6 +33,4 @@ thư mục `.wrangler` trên máy. Xoá để làm lại từ đầu: `npm run x
 | `tests/` | Kiểm tra tự động (`npm test`) |
 
 ## Lưu ý
-
-- Không đưa file `.dev.vars` hay khóa bí mật lên GitHub. Khóa trên Cloudflare đặt bằng `npx wrangler secret put <TÊN>`.
 - Sau khi đưa lên mạng, đăng nhập `admin` / `123456` và đổi mật khẩu ngay.
